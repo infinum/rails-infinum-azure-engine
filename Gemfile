@@ -7,7 +7,7 @@ git_source(:github) { |repo_name| "https://github.com/#{repo_name}" }
 # Specify your gem's dependencies in infinum_azure.gemspec
 gemspec
 
-gem 'rails', '~> 7.0.0'
+gem 'rails', '~> 8.1.0'
 
 gem 'base64'
 gem 'bigdecimal'
@@ -28,5 +28,5 @@ gem 'rubocop-infinum'
 gem 'rubocop-rake'
 gem 'rubocop-rspec_rails'
 gem 'simplecov'
-gem 'sqlite3', '~> 1.4'
+gem 'sqlite3', '>= 2.10.2'
 gem 'webmock'

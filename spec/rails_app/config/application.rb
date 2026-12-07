@@ -10,7 +10,6 @@ module RailsApp
   class Application < Rails::Application
     config.root = File.expand_path('..', __dir__)
     config.i18n.enforce_available_locales = true
-    config.active_record.legacy_connection_handling = false
 
     InfinumAzure.config.resource_name = 'User'
     InfinumAzure.config.resource_attributes = [

@@ -14,3 +14,4 @@ coverage
 
 Gemfile.lock
 spec/rails_app/db/development.sqlite3
+spec/rails_app/tmp/local_secret.txt
